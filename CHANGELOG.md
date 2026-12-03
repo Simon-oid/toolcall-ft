@@ -4,6 +4,17 @@ All notable changes to toolcall-ft. Dates are ISO 8601.
 
 ## Unreleased
 
+### Closed loop on the model's own history
+
+- `rollout.py` (with `tests/test_rollout.py`) replays episodes on the
+  model's own calls and replies; a wrong call gets the servers' answer where
+  it is known, with at most three retries.
+- Runs for the base 1.5B, v7 and the 7B on `test_hand9` and `mt8_test_ood`
+  (`results/rollout-*`), README section "Closed loop". Episodes right barely
+  move against teacher forcing (v7 0.58 → 0.60 and 0.17 → 0.17; 7B 0.29 →
+  0.29 and 0.16 → 0.14), and only 3 of 58 episodes that got a server error
+  back recovered.
+
 ### Demo on v7
 
 - `scripts/demo.py` and the README recording now use v7, the default (they

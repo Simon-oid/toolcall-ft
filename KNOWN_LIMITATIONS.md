@@ -14,9 +14,14 @@ fixed it, is in [`docs/results.md`](docs/results.md).
 - **Six tools, two servers, fixed.** The model was trained on these schemas
   and tested on these schemas. Nothing shows it calls *other* tools better
   than the base model does.
-- **Multi-step is teacher-forced.** Episodes are scored one turn at a time,
-  with the right history before each turn. A model that goes wrong and then
-  recovers is never tested, and neither is a model whose error compounds.
+- **Multi-step is mostly teacher-forced.** The tables score each turn with
+  the right history before it. `rollout.py` replays `test_hand9` and
+  `mt8_test_ood` on the model's own history, but only for seed 0 of the base
+  1.5B, v7 and the 7B (not v8), and a wrong call can only be retried when
+  the server's answer is known: unknown tool, schema error, or `fs_*` on a
+  generated file tree. A wrong `crag_*` call, or an `fs_*` call on a
+  hand-written episode, ends the episode, so recovery from those is not
+  measured.
 - **Tool results are simulated.** They come from an in-memory file tree and
   corpus in the servers' formats, checked byte for byte against
   `filesystem-mcp` on 60 episodes of `episodes.py` and 80 of `rare.py`

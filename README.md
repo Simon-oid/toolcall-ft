@@ -419,12 +419,45 @@ the 3B askdocs uses by default. In the run with v2 it was a third faster
 against 0.60), like the base 1.5B. What the fine-tuning bought is tool
 calling.
 
+## Closed loop: the model's own history
+
+Every episode number above is teacher-forced: each turn is scored with the
+right history before it. [`rollout.py`](src/toolcall/rollout.py) plays the
+same episodes on the model's own history instead. Its calls and replies
+stay in the conversation, and a wrong call gets the answer the servers would
+give, where that answer is known (unknown tool, schema error in cMCP's
+format, the real `filesystem-mcp` on a generated episode's file tree), with
+up to three retries. Seed 0 of each model, 2026-12-03
+([`results/rollout-1.5b/`](results/rollout-1.5b/),
+[`results/rollout-ft-1.5b-v7/`](results/rollout-ft-1.5b-v7/),
+[`results/rollout-7b/`](results/rollout-7b/)):
+
+| episodes right | `test_hand9` (48, blind), teacher-forced → own history | `mt8_test_ood` (180), teacher-forced → own history |
+|---|---|---|
+| Qwen2.5-1.5B base | 0.21 → 0.19 | 0.07 → 0.06 |
+| Qwen2.5-7B base | 0.29 → 0.29 | 0.16 → 0.14 |
+| **v7**, the default | 0.58 → **0.60** | 0.17 → **0.17** |
+
+- **Teacher forcing did not flatter the models.** On its own history each
+  model gets nearly the same share of episodes right, within three episodes
+  either way, and v7 keeps its lead over the 7B. An episode only counts if
+  every turn is right, so the first wrong turn already sinks it under
+  either scoring, and there is little left for errors to compound.
+- **Server errors are almost never recovered from.** 58 episodes got a
+  server's error back after a wrong call; 3 of them then reached the end
+  (base 2 of 28, v7 1 of 20, 7B 0 of 10). Most failures stop without
+  one: a reply where a call was due, or a wrong call whose answer is not
+  known (`crag_*`, or `fs_*` on hand-written episodes with no file tree).
+- `mt8_test_ood` is v8's retry set, which v7 was not trained for; v8 itself
+  was not run in closed loop.
+
 ## Limits
 
 Three training seeds for v2 to v8, for DPO and for GRPO, one for v1; askdocs on one
 seed of each. Six fixed tools, English only. Episodes are scored with the
-right history before each turn, so a model that recovers from its own
-mistake is never tested. The hand-written sets are small: test_hand7 has 27
+right history before each turn; the closed-loop check on the model's own
+history covers one seed of three models on two sets, and recovery only after
+errors whose server answer is known. The hand-written sets are small: test_hand7 has 27
 final turns with a value to report, too few for one seed's change to be
 significant, and `test_hand8`'s eight families have 2–3 episodes each. [`KNOWN_LIMITATIONS.md`](KNOWN_LIMITATIONS.md) has the full
 list, and [`docs/architecture.md`](docs/architecture.md) the design
