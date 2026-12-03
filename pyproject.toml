@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "toolcall-ft"
-version = "0.1.0"
+version = "0.2.0"
 description = "Can a small open model call MCP tools as reliably as a large one? Fine-tuning, judged by cMCP's own validator."
 readme = "README.md"
 requires-python = ">=3.11"

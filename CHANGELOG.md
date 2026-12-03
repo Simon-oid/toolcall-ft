@@ -4,6 +4,13 @@ All notable changes to toolcall-ft. Dates are ISO 8601.
 
 ## Unreleased
 
+## 0.2.0 — 2026-12-03
+
+Six more model versions (v3–v8, three seeds each), multi-step episodes,
+three rounds of preference tuning and GRPO, and a closed-loop check on the
+model's own history. v7 is the default: on hand-written multi-step
+episodes it gets 0.56–0.62 right, against the 7B's 0.29–0.47.
+
 ### Closed loop on the model's own history
 
 - `rollout.py` (with `tests/test_rollout.py`) replays episodes on the
