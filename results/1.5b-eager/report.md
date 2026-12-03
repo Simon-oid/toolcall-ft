@@ -1,6 +1,6 @@
 # 1.5b-eager
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-1.5b-instruct-q8_0.gguf · decoding: whole reply constrained to a valid call or {name: none} (eager) · llama.cpp: b1-a4d4f2f · commit: fb164bc · date: 2026-11-10 · cases: 474
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-1.5b-instruct-q8_0.gguf · decoding: whole reply constrained to a valid call or {name: none} (eager) · llama.cpp: b1-a4d4f2f · commit: ba786e3 · date: 2026-11-10 · cases: 474
 
 ## test_id (120 need a call, 60 need none)
 

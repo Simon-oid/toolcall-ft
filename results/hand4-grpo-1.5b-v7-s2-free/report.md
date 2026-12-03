@@ -1,6 +1,6 @@
 # hand4-grpo-1.5b-v7-s2-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: grpo-1.5b-v7-s2-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-39-g8902c62-dirty · date: 2026-11-27 · cases: 40
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: grpo-1.5b-v7-s2-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-39-g1e7a758-dirty · date: 2026-11-27 · cases: 40
 
 ## test_hand4 (20 need a call, 20 need none)
 

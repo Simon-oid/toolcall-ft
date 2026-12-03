@@ -1,6 +1,6 @@
 # mtg-ft-1.5b-v7-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v7-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g44a2dba · date: 2026-11-26 · cases: 722
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v7-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g28100f9 · date: 2026-11-26 · cases: 722
 
 ## mt_test_id_g (150 need a call, 120 need none, 120 episodes)
 

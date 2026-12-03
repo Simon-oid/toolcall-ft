@@ -435,7 +435,7 @@ v8 adds data for the retry and, beside each kind, a twin where the history
 already answers, so that the model learns when not to retry.
 - **A brief first, then a blind set.** [`data/test_hand9.txt`](../data/test_hand9.txt)
   (48 episodes, 125 scored steps) was written from a brief and committed
-  (c9101bc, 40d4a27) before the generator (e8e577d): five retry parts
+  (29b613d, a3497c1) before the generator (ff137b1): five retry parts
   (`r1_` missing file → list the folder, `r2_` empty search → a word from the
   conversation, `r3_` off-topic results → the term they point to, `r4_`
   search instead of guessing a file name, `r5_` listing without the file →

@@ -1,6 +1,6 @@
 # hand8-1.5b-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-1.5b-instruct-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g44a2dba · date: 2026-11-25 · cases: 90
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-1.5b-instruct-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g28100f9 · date: 2026-11-25 · cases: 90
 
 ## test_hand8 (47 need a call, 43 need none, 43 episodes)
 

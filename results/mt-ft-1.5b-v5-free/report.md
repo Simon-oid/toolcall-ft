@@ -1,6 +1,6 @@
 # mt-ft-1.5b-v5-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v5-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-19-g183477c · date: 2026-11-22 · cases: 722
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v5-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-19-ga30a93d · date: 2026-11-22 · cases: 722
 
 ## mt_test_id (150 need a call, 120 need none, 120 episodes)
 

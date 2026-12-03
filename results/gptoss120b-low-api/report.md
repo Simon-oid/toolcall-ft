@@ -1,6 +1,6 @@
 # gptoss120b-low-api
 
-model: openai/gpt-oss-120b · gguf: gpt-oss-120b · decoding: hosted API, native tool calling, temperature 0 · llama.cpp: hosted API https://api.groq.com/openai/v1, reasoning_effort low · commit: v0.1.0-2-gbece5fc · date: 2026-11-14 · cases: 474
+model: openai/gpt-oss-120b · gguf: gpt-oss-120b · decoding: hosted API, native tool calling, temperature 0 · llama.cpp: hosted API https://api.groq.com/openai/v1, reasoning_effort low · commit: v0.1.0-2-gf8a28bd · date: 2026-11-14 · cases: 474
 
 ## test_id (120 need a call, 60 need none)
 

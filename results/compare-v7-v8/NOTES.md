@@ -8,7 +8,7 @@
   2 epochs, final eval loss 0.035 / 0.035 / 0.035. 6668 training examples (v7 5132), longest
   1498 tokens.
 - `test_hand9` (48 episodes, 125 scored steps) was written from a brief and committed
-  (c9101bc, 40d4a27) before the generator (e8e577d). A blind checker printed only counts,
+  (29b613d, a3497c1) before the generator (ff137b1). A blind checker printed only counts,
   errors and overlap (0 shared contexts, 0 shared 6-grams with any training split); the set's
   text and every result on it stayed unopened until the three v8 seeds had been evaluated.
 - `pooled.md`: `scripts/pooled.py ft-1.5b-v7 ft-1.5b-v8` (three seeds summed, exact McNemar

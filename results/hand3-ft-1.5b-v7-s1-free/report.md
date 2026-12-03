@@ -1,6 +1,6 @@
 # hand3-ft-1.5b-v7-s1-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v7-s1-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g44a2dba · date: 2026-11-26 · cases: 48
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v7-s1-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g28100f9 · date: 2026-11-26 · cases: 48
 
 ## test_hand3 (34 need a call, 14 need none)
 

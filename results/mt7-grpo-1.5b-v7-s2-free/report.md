@@ -1,6 +1,6 @@
 # mt7-grpo-1.5b-v7-s2-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: grpo-1.5b-v7-s2-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-39-g8902c62-dirty · date: 2026-11-27 · cases: 892
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: grpo-1.5b-v7-s2-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-39-g1e7a758-dirty · date: 2026-11-27 · cases: 892
 
 ## mt7_test_id (190 need a call, 144 need none, 144 episodes)
 

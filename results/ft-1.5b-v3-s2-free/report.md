@@ -1,6 +1,6 @@
 # ft-1.5b-v3-s2-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v3-s2-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-8-gf20d47e · date: 2026-11-17 · cases: 474
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v3-s2-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-8-gb043ce1 · date: 2026-11-17 · cases: 474
 
 ## test_id (120 need a call, 60 need none)
 

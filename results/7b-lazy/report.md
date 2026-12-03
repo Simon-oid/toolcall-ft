@@ -1,6 +1,6 @@
 # 7b-lazy
 
-model: Qwen/Qwen2.5-7B-Instruct · gguf: qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf · decoding: llama.cpp tool grammar, applied once a call starts (lazy) · llama.cpp: b1-a4d4f2f · commit: fb164bc · date: 2026-11-10 · cases: 474
+model: Qwen/Qwen2.5-7B-Instruct · gguf: qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf · decoding: llama.cpp tool grammar, applied once a call starts (lazy) · llama.cpp: b1-a4d4f2f · commit: ba786e3 · date: 2026-11-10 · cases: 474
 
 ## test_id (120 need a call, 60 need none)
 

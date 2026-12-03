@@ -1,6 +1,6 @@
 # hand5-7b-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-12-ga660538 · date: 2026-11-21 · cases: 39
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-12-g7b54c28 · date: 2026-11-21 · cases: 39
 
 ## test_hand5 (21 need a call, 18 need none)
 

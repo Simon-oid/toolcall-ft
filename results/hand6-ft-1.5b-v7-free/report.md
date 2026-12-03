@@ -1,6 +1,6 @@
 # hand6-ft-1.5b-v7-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v7-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g44a2dba · date: 2026-11-26 · cases: 74
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: ft-1.5b-v7-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-37-g28100f9 · date: 2026-11-26 · cases: 74
 
 ## test_hand6 (42 need a call, 32 need none, 32 episodes)
 

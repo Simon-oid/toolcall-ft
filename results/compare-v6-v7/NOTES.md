@@ -3,8 +3,8 @@
 - v7 = v6's recipe (`--multistep --grounded`) plus `rare.py`'s twelve episode kinds
   (`--rare`: `mt7_train`, `mt7_val`), three seeds (20261110, 1, 2), 2 epochs, final eval loss
   0.037 / 0.040 / 0.036. 5132 training examples (v6 3376), longest 1498 tokens.
-- `test_hand8` (43 episodes, 90 scored steps) was written from a brief and committed (dc5aaa2)
-  before the generator (44a2dba); its text and every result on it stayed unopened until the
+- `test_hand8` (43 episodes, 90 scored steps) was written from a brief and committed (a592d96)
+  before the generator (28100f9); its text and every result on it stayed unopened until the
   three v7 seeds had been evaluated. One generator phrasing that matched it was reworded before
   training (see CHANGELOG).
 - `pooled.md`: `scripts/pooled.py ft-1.5b-v6 ft-1.5b-v7` (three seeds summed, exact McNemar per

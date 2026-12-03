@@ -1,6 +1,6 @@
 # rollout-1.5b
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-1.5b-instruct-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-51-g3c216b3 · date: 2026-12-03 · episodes: 228 · max detours: 3
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: qwen2.5-1.5b-instruct-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-51-gb328236 · date: 2026-12-03 · episodes: 228 · max detours: 3
 
 | split | episodes | teacher-forced right | right, own history | right after a detour | TF right, closed loop not | closed loop right, TF not |
 |---|---|---|---|---|---|---|

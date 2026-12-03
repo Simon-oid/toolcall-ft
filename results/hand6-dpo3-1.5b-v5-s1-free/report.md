@@ -1,6 +1,6 @@
 # hand6-dpo3-1.5b-v5-s1-free
 
-model: Qwen/Qwen2.5-1.5B-Instruct · gguf: dpo3-1.5b-v5-s1-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-30-gec3c33b · date: 2026-11-25 · cases: 74
+model: Qwen/Qwen2.5-1.5B-Instruct · gguf: dpo3-1.5b-v5-s1-q8_0.gguf · decoding: free, greedy · llama.cpp: b1-a4d4f2f · commit: v0.1.0-30-gfff95df · date: 2026-11-25 · cases: 74
 
 ## test_hand6 (42 need a call, 32 need none, 32 episodes)
 
